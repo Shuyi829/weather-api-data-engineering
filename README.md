@@ -55,7 +55,7 @@ flowchart LR
 ## Project layout
 
 ```
-05 weather-api-data-engineering/
+weather-api-data-engineering/
 ├── extract/
 │   └── extract_weather.py          # API -> landing zone -> DuckDB raw (+ _SUCCESS)
 ├── dbt/weather/
